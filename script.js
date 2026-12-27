@@ -1,230 +1,78 @@
-﻿const LESSONS = [
-  {
-    id: "lien-hop-quoc", number: "01", title: "Liên hợp quốc", period: "1945", tag: "Thế giới",
-    summary: "Tổ chức quốc tế lớn nhất, giữ vai trò trung tâm trong việc duy trì hòa bình và thúc đẩy hợp tác.",
-    image: "images/bai-01-lien-hop-quoc.svg",
-    alt: "Biểu tượng Liên hợp quốc với địa cầu và hai cành ô liu",
-    context: "Thành lập ngày 24/10/1945 tại Xan Phran-xi-xcô, với vai trò quan trọng của Mỹ, Anh và Liên Xô.",
-    milestones: ["24/10/1945: Liên hợp quốc thành lập", "6 cơ quan chính", "5 nguyên tắc hoạt động"],
-    keyPoints: "Duy trì hòa bình, phát triển quan hệ hữu nghị, hợp tác quốc tế và điều hòa hoạt động giữa các quốc gia.",
-    meaning: "Giữ gìn hòa bình, bảo vệ quyền con người, thúc đẩy hợp tác và phát triển.", tags: "liên hợp quốc nhân quyền hòa bình 1945"
-  },
-  {
-    id: "ianta", number: "02", title: "Trật tự thế giới hai cực Ianta", period: "1945–1991", tag: "Thế giới",
-    summary: "Trật tự thế giới hình thành sau Chiến tranh thế giới thứ hai, xoay quanh Mỹ và Liên Xô.",
-    image: "images/bai-02-ianta.svg",
-    alt: "Ba nhà lãnh đạo tại bàn hội nghị Ianta, phía sau là hai khối ảnh hưởng",
-    context: "Hội nghị Ianta tháng 2/1945 gồm Mỹ, Anh và Liên Xô đã quyết định nhiều vấn đề quan trọng sau chiến tranh.",
-    milestones: ["2/1945: Hội nghị Ianta", "Mỹ và Liên Xô trở thành hai cực", "12/1991: Trật tự chấm dứt"],
-    keyPoints: "Tiêu diệt phát xít, thành lập Liên hợp quốc và phân chia phạm vi ảnh hưởng. Thế giới chia thành hai phe trong thời kì Chiến tranh lạnh.",
-    meaning: "Sự sụp đổ gắn với khủng hoảng và tan rã của Liên Xô, sự suy giảm tương đối của Mỹ và sự phát triển của các trung tâm kinh tế mới.", tags: "ianta hai cực mỹ liên xô chiến tranh lạnh"
-  },
-  {
-    id: "sau-chien-tranh-lanh", number: "03", title: "Trật tự thế giới sau Chiến tranh lạnh", period: "Sau 1991", tag: "Thế giới",
-    summary: "Bốn xu thế lớn định hình quan hệ quốc tế và tạo ra cả cơ hội lẫn thách thức cho Việt Nam.",
-    image: "images/bai-03-sau-chien-tranh-lanh.svg",
-    alt: "Mạng lưới nhiều trung tâm quyền lực, biểu đồ kinh tế và toàn cầu hóa",
-    context: "Sau khi trật tự hai cực Ianta chấm dứt, quan hệ quốc tế chuyển biến theo nhiều hướng đan xen.",
-    milestones: ["Đa cực hóa", "Kinh tế là trung tâm", "Đối thoại và hợp tác", "Toàn cầu hóa"],
-    keyPoints: "Các quốc gia liên kết, phụ thuộc lẫn nhau; cạnh tranh vẫn tồn tại bên cạnh hợp tác.",
-    meaning: "Việt Nam có cơ hội thu hút đầu tư, tiếp thu công nghệ và mở rộng quan hệ, nhưng phải đối mặt với cạnh tranh, nguy cơ tụt hậu, mất bản sắc và an ninh phi truyền thống.", tags: "toàn cầu hóa đa cực kinh tế hợp tác việt nam"
-  },
-  {
-    id: "asean-ra-doi", number: "04", title: "Sự ra đời và phát triển ASEAN", period: "1967–1999", tag: "ASEAN",
-    summary: "Từ 5 nước sáng lập, ASEAN mở rộng thành tổ chức gồm 10 thành viên ở Đông Nam Á.",
-    image: "images/bai-04-asean.svg",
-    alt: "Năm lá cờ của các nước sáng lập ASEAN tại Băng Cốc năm 1967",
-    context: "ASEAN thành lập ngày 8/8/1967 tại Băng Cốc theo Tuyên bố Băng Cốc.",
-    milestones: ["8/8/1967: Thành lập", "1995: Việt Nam gia nhập", "1999: Campuchia gia nhập"],
-    keyPoints: "Năm nước sáng lập là Indonesia, Malaysia, Philippines, Singapore và Thái Lan. Mục tiêu là hợp tác kinh tế, văn hóa, xã hội và duy trì hòa bình khu vực.",
-    meaning: "ASEAN có 10 thành viên, tạo nền tảng hợp tác và ổn định ở Đông Nam Á.", tags: "asean băng cốc đông nam á 1967 1995"
-  },
-  {
-    id: "cong-dong-asean", number: "05", title: "Cộng đồng ASEAN", period: "1997–2015", tag: "ASEAN",
-    summary: "Cộng đồng ASEAN hình thành với ba trụ cột: chính trị – an ninh, kinh tế, văn hóa – xã hội.",
-    image: "images/bai-05-cong-dong-asean.svg",
-    alt: "Ngôi đền ba trụ cột của Cộng đồng ASEAN với vòng sao phía trên",
-    context: "Tầm nhìn ASEAN 2020, Tuyên bố Bali II và Hiến chương ASEAN từng bước xây dựng cộng đồng.",
-    milestones: ["1997: Tầm nhìn ASEAN 2020", "2007: Hiến chương ASEAN", "31/12/2015: Cộng đồng hình thành"],
-    keyPoints: "Ba trụ cột gồm chính trị – an ninh, kinh tế và văn hóa – xã hội.",
-    meaning: "Cộng đồng có triển vọng tăng cường hợp tác và nâng cao vị thế quốc tế, nhưng còn thách thức về chênh lệch kinh tế, lãnh thổ, văn hóa và an ninh.", tags: "asean cộng đồng bali hiến chương 2015"
-  },
-  {
-    id: "cach-mang-thang-tam", number: "06", title: "Cách mạng tháng Tám 1945", period: "1945", tag: "Việt Nam",
-    summary: "Tổng khởi nghĩa giành chính quyền, mở ra kỉ nguyên độc lập và tự do cho dân tộc Việt Nam.",
-    image: "images/bai-06-cach-mang-thang-tam.svg",
-    alt: "Cờ đỏ sao vàng tung bay trên nền nhà hát và đám đông biểu tình năm 1945",
-    context: "Nhật đầu hàng Đồng minh ngày 15/8/1945, tạo thời cơ cách mạng. Đảng quyết định phát động Tổng khởi nghĩa.",
-    milestones: ["19/8: Hà Nội thắng lợi", "23/8: Huế thắng lợi", "25/8: Sài Gòn thắng lợi", "2/9: Tuyên ngôn Độc lập"],
-    keyPoints: "Ngày 13/8 thành lập Ủy ban Khởi nghĩa toàn quốc; ngày 30/8 vua Bảo Đại thoái vị.",
-    meaning: "Giành độc lập dân tộc, thành lập nước Việt Nam Dân chủ Cộng hòa, chấm dứt chế độ phong kiến và cổ vũ phong trào giải phóng dân tộc thế giới.", tags: "cách mạng tháng tám hồ chí minh tuyên ngôn độc lập 1945"
-  },
-  {
-    id: "khang-chien-chong-phap", number: "07", title: "Kháng chiến chống Pháp", period: "1945–1954", tag: "Việt Nam",
-    summary: "Cuộc kháng chiến toàn dân, toàn diện, trường kì kết thúc bằng thắng lợi Điện Biên Phủ.",
-    image: "images/bai-07-dien-bien-phu.svg",
-    alt: "Thung lũng Điện Biên Phủ với núi đồi, khói lửa và lá cờ chiến thắng trên đồi",
-    context: "Pháp quay lại xâm lược Việt Nam và đánh chiếm Nam Bộ ngày 23/9/1945.",
-    milestones: ["Việt Bắc 1947", "Biên giới 1950", "Điện Biên Phủ 13/3–7/5/1954"],
-    keyPoints: "Đường lối: Toàn dân – Toàn diện – Trường kỳ – Tự lực cánh sinh – Tranh thủ quốc tế.",
-    meaning: "Chấm dứt chiến tranh xâm lược của Pháp, giải phóng miền Bắc và cổ vũ phong trào giải phóng dân tộc.", tags: "pháp việt bắc biên giới điện biên phủ 1954"
-  },
-  {
-    id: "khang-chien-chong-my", number: "08", title: "Kháng chiến chống Mỹ", period: "1954–1975", tag: "Việt Nam",
-    summary: "Ba mươi năm đấu tranh kết thúc bằng Đại thắng mùa Xuân 1975 và thống nhất đất nước.",
-    image: "images/bai-08-giai-phong-mien-nam.svg",
-    alt: "Xe tăng tiến qua cổng Dinh Độc Lập ngày 30 tháng 4 năm 1975",
-    context: "Đất nước tạm thời chia cắt tại vĩ tuyến 17; miền Bắc xây dựng chủ nghĩa xã hội, miền Nam đấu tranh chống Mỹ và chính quyền Sài Gòn.",
-    milestones: ["1959–1960: Đồng khởi", "1968: Tết Mậu Thân", "27/1/1973: Hiệp định Paris", "30/4/1975: Giải phóng miền Nam"],
-    keyPoints: "Ba chiến lược: Chiến tranh đặc biệt, Chiến tranh cục bộ, Việt Nam hóa chiến tranh. Ba chiến dịch Xuân 1975: Tây Nguyên, Huế – Đà Nẵng, Hồ Chí Minh.",
-    meaning: "Kết thúc chiến tranh, giải phóng miền Nam, thống nhất đất nước và cổ vũ phong trào giải phóng dân tộc.", tags: "chống mỹ đồng khởi mậu thân paris xuân 1975"
-  },
-  {
-    id: "bao-ve-to-quoc", number: "09", title: "Đấu tranh bảo vệ Tổ quốc sau 1975", period: "1975–1988", tag: "Việt Nam",
-    summary: "Bảo vệ độc lập, chủ quyền và toàn vẹn lãnh thổ trong bối cảnh đất nước vừa thống nhất.",
-    image: "images/bai-09-bao-ve-to-quoc.svg",
-    alt: "Biển đảo, ngọn hải đăng và chiếc khiên bảo vệ chủ quyền Tổ quốc",
-    context: "Đất nước thống nhất nhưng phải khắc phục hậu quả chiến tranh, kinh tế yếu kém và tình hình biên giới phức tạp.",
-    milestones: ["7/1/1979: Giải phóng Phnôm Pênh", "17/2/1979: Biên giới phía Bắc", "3/1988: Sự kiện Gạc Ma"],
-    keyPoints: "Đấu tranh ở biên giới Tây Nam, biên giới phía Bắc và bảo vệ chủ quyền biển đảo Hoàng Sa, Trường Sa.",
-    meaning: "Bảo vệ thành quả cách mạng, độc lập, chủ quyền và giữ gìn hòa bình, ổn định đất nước.", tags: "biên giới tây nam phía bắc biển đảo gạc ma 1979 1988"
-  },
-  {
-    id: "doi-moi", number: "10", title: "Công cuộc Đổi mới", period: "Từ 1986", tag: "Việt Nam",
-    summary: "Đổi mới toàn diện, trọng tâm là kinh tế, đưa Việt Nam hội nhập và phát triển.",
-    image: "images/bai-10-doi-moi.svg",
-    alt: "Thành phố hiện đại, cần cẩu xây dựng và đồ thị tăng trưởng thời kì Đổi mới",
-    context: "Đại hội VI tháng 12/1986 khởi xướng Đổi mới trong bối cảnh cơ chế bao cấp bộc lộ nhiều hạn chế.",
-    milestones: ["1986–1995: Xóa bỏ bao cấp", "1996–2006: Công nghiệp hóa", "2006–nay: Hội nhập quốc tế"],
-    keyPoints: "Ba chương trình kinh tế lớn: lương thực – thực phẩm, hàng tiêu dùng và hàng xuất khẩu.",
-    meaning: "Kinh tế phát triển, đời sống nhân dân nâng cao, quan hệ quốc tế mở rộng và vị thế Việt Nam được nâng cao.", tags: "đổi mới đại hội vi kinh tế hội nhập 1986"
-  }
+const LESSONS = [
+{id:"lien-hop-quoc",number:"01",title:"Liên hợp quốc",period:"1945",tag:"Thế giới",summary:"Tổ chức quốc tế lớn nhất, giữ vai trò trung tâm trong duy trì hòa bình, an ninh và thúc đẩy hợp tác toàn cầu.",image:"images/bai-01-lien-hop-quoc.svg",alt:"Biểu tượng Liên hợp quốc với địa cầu và cành ô liu",context:"Trong Chiến tranh thế giới thứ hai, các nước Đồng minh nhận thấy cần có một tổ chức quốc tế để ngăn ngừa chiến tranh. Hội nghị Xan Phran-xi-xcô thông qua Hiến chương ngày 26/6/1945; Liên hợp quốc chính thức hoạt động từ 24/10/1945.",milestones:["26/6/1945: Hiến chương Liên hợp quốc được ký.","24/10/1945: Liên hợp quốc chính thức thành lập.","Ban đầu có 51 quốc gia thành viên."],keyPoints:"Mục đích: duy trì hòa bình và an ninh quốc tế; phát triển quan hệ hữu nghị; hợp tác giải quyết các vấn đề kinh tế, xã hội, văn hóa, nhân đạo và thúc đẩy quyền con người; điều hòa hành động chung. Năm nguyên tắc: bình đẳng chủ quyền; thực hiện nghĩa vụ; giải quyết tranh chấp bằng hòa bình; không đe dọa hoặc sử dụng vũ lực; không can thiệp công việc nội bộ; thành viên giúp đỡ Liên hợp quốc và không hỗ trợ quốc gia bị áp dụng biện pháp cưỡng chế.",meaning:"Liên hợp quốc là diễn đàn quốc tế rộng lớn, góp phần gìn giữ hòa bình, hỗ trợ phát triển, thúc đẩy quyền con người và xử lý vấn đề toàn cầu. Tổ chức vẫn đối mặt với hạn chế do khác biệt lợi ích và quyền phủ quyết tại Hội đồng Bảo an.",tags:"liên hợp quốc nhân quyền hòa bình 1945 hiến chương hội đồng bảo an"},
+{id:"ianta",number:"02",title:"Trật tự thế giới hai cực Ianta",period:"1945–1991",tag:"Thế giới",summary:"Trật tự quốc tế sau Chiến tranh thế giới thứ hai, hình thành từ thỏa thuận của ba cường quốc và đối đầu giữa hai siêu cường.",image:"images/bai-02-ianta.svg",alt:"Hội nghị Ianta và hai cực ảnh hưởng thế giới",context:"Đầu năm 1945, Chiến tranh thế giới thứ hai sắp kết thúc nhưng các cường quốc cần giải quyết việc kết thúc chiến tranh, tổ chức thế giới sau chiến tranh và phân chia phạm vi ảnh hưởng. Hội nghị Ianta diễn ra tháng 2/1945 với Mỹ, Anh và Liên Xô.",milestones:["2/1945: Hội nghị Ianta thống nhất tiêu diệt tận gốc chủ nghĩa phát xít và thành lập Liên hợp quốc.","Châu Âu và châu Á được sắp xếp phạm vi ảnh hưởng theo thỏa thuận của các cường quốc.","Mỹ và Liên Xô trở thành hai cực; Chiến tranh lạnh kéo dài nhiều thập niên.","12/1991: Liên Xô tan rã, trật tự hai cực chấm dứt."],keyPoints:"Hội nghị Ianta và những thỏa thuận sau đó tạo khuôn khổ cho trật tự thế giới hai cực. Mỹ đứng đầu hệ thống tư bản chủ nghĩa, Liên Xô đứng đầu hệ thống xã hội chủ nghĩa. Hai bên cạnh tranh về chính trị, quân sự, kinh tế và ảnh hưởng quốc tế, nhưng tránh đối đầu quân sự trực tiếp giữa hai siêu cường.",meaning:"Trật tự hai cực chi phối quan hệ quốc tế trong thời gian dài, tác động sâu sắc đến chiến tranh, hòa bình và phong trào giải phóng dân tộc. Sự tan rã của Liên Xô năm 1991 khép lại trật tự này.",tags:"ianta hai cực mỹ liên xô chiến tranh lạnh hội nghị 1945"},
+{id:"sau-chien-tranh-lanh",number:"03",title:"Trật tự thế giới sau Chiến tranh lạnh",period:"Sau 1991",tag:"Thế giới",summary:"Quan hệ quốc tế chuyển biến theo hướng đa cực, lấy phát triển kinh tế làm trọng tâm và tăng cường hợp tác.",image:"images/bai-03-sau-chien-tranh-lanh.svg",alt:"Các trung tâm quyền lực và mạng lưới toàn cầu hóa",context:"Sau khi Liên Xô tan rã năm 1991, trật tự hai cực Ianta chấm dứt. Mỹ tạm thời có ưu thế vượt trội, nhưng nhiều trung tâm kinh tế và chính trị khác tiếp tục phát triển, làm thay đổi tương quan lực lượng.",milestones:["Xu thế đa cực: nhiều trung tâm quyền lực cùng gia tăng vai trò.","Kinh tế trở thành trọng tâm cạnh tranh và phát triển.","Đối thoại, hợp tác được coi trọng, dù cạnh tranh và xung đột vẫn tồn tại.","Toàn cầu hóa phát triển mạnh, làm tăng sự phụ thuộc lẫn nhau."],keyPoints:"Bốn xu thế nổi bật: hình thành trật tự thế giới đa cực; các quốc gia điều chỉnh chiến lược, lấy phát triển kinh tế làm trọng tâm; hòa bình, hợp tác và phát triển là xu thế chủ đạo; toàn cầu hóa. Các xu thế đan xen, tác động khác nhau đến từng quốc gia.",meaning:"Cơ hội với Việt Nam: mở rộng thị trường, thu hút đầu tư, tiếp nhận khoa học – công nghệ, tăng cường đối ngoại. Thách thức: cạnh tranh gay gắt, nguy cơ tụt hậu, phụ thuộc bên ngoài, sức ép bảo vệ bản sắc văn hóa và bảo đảm an ninh.",tags:"toàn cầu hóa đa cực kinh tế hợp tác việt nam sau 1991"},
+{id:"asean-ra-doi",number:"04",title:"Sự ra đời và phát triển ASEAN",period:"1967–1999",tag:"ASEAN",summary:"ASEAN ra đời từ nhu cầu hợp tác khu vực, từng bước mở rộng từ 5 thành viên sáng lập lên 10 nước.",image:"images/bai-04-asean.svg",alt:"Các quốc gia sáng lập ASEAN tại Băng Cốc năm 1967",context:"Sau khi giành độc lập, các nước Đông Nam Á cần môi trường hòa bình, ổn định để phát triển và hạn chế ảnh hưởng của cạnh tranh nước lớn. Ngày 8/8/1967, tại Băng Cốc, Indonesia, Malaysia, Philippines, Singapore và Thái Lan ký Tuyên bố Băng Cốc, thành lập ASEAN.",milestones:["8/8/1967: ASEAN thành lập với 5 nước sáng lập.","1984: Brunei gia nhập.","1995: Việt Nam gia nhập; 1997: Lào và Myanmar gia nhập.","1999: Campuchia gia nhập, hoàn thành ASEAN 10."],keyPoints:"Mục tiêu ban đầu: thúc đẩy tăng trưởng kinh tế, tiến bộ xã hội, phát triển văn hóa; duy trì hòa bình, ổn định khu vực; tăng cường hợp tác và hỗ trợ lẫn nhau. Nguyên tắc: tôn trọng độc lập, chủ quyền, bình đẳng, không can thiệp công việc nội bộ và giải quyết tranh chấp bằng biện pháp hòa bình.",meaning:"ASEAN tạo cơ chế đối thoại và hợp tác khu vực, góp phần xây dựng Đông Nam Á hòa bình, ổn định. Việt Nam gia nhập năm 1995 mở ra giai đoạn hội nhập khu vực sâu rộng hơn.",tags:"asean băng cốc đông nam á 1967 1984 1995 1997 1999"},
+{id:"cong-dong-asean",number:"05",title:"Cộng đồng ASEAN",period:"1997–2015",tag:"ASEAN",summary:"Cộng đồng ASEAN hình thành ngày 31/12/2015 trên ba trụ cột liên kết chặt chẽ.",image:"images/bai-05-cong-dong-asean.svg",alt:"Ba trụ cột của Cộng đồng ASEAN",context:"Sau khi ASEAN mở rộng đủ 10 thành viên, nhu cầu tăng cường liên kết trở nên rõ nét. Tầm nhìn ASEAN 2020 (1997), Tuyên bố Bali II (2003), Hiến chương ASEAN (2007) và Lộ trình xây dựng Cộng đồng tạo cơ sở cho quá trình hình thành.",milestones:["1997: Thông qua Tầm nhìn ASEAN 2020.","2003: Tuyên bố Bali II xác định xây dựng Cộng đồng ASEAN với ba trụ cột.","2007: Hiến chương ASEAN được ký, xác lập khuôn khổ thể chế.","31/12/2015: Cộng đồng ASEAN chính thức hình thành."],keyPoints:"Ba trụ cột: (1) Cộng đồng Chính trị – An ninh ASEAN (APSC): duy trì hòa bình, an ninh, giải quyết bất đồng bằng biện pháp hòa bình; (2) Cộng đồng Kinh tế ASEAN (AEC): thúc đẩy thị trường và cơ sở sản xuất thống nhất, lưu chuyển thuận lợi hơn; (3) Cộng đồng Văn hóa – Xã hội ASEAN (ASCC): nâng cao chất lượng sống, phúc lợi, bản sắc và gắn kết cộng đồng.",meaning:"Triển vọng: thị trường rộng hơn, tăng sức hấp dẫn đầu tư, nâng cao tiếng nói quốc tế và thúc đẩy giao lưu nhân dân. Thách thức: chênh lệch phát triển, khác biệt thể chế – văn hóa, tranh chấp chủ quyền, tội phạm xuyên quốc gia và yêu cầu thống nhất lập trường.",tags:"asean cộng đồng bali hiến chương 2015 apsc aec ascc ba trụ cột"},
+{id:"cach-mang-thang-tam",number:"06",title:"Cách mạng tháng Tám 1945",period:"1945",tag:"Việt Nam",summary:"Tổng khởi nghĩa giành chính quyền trong cả nước, lập nên nước Việt Nam Dân chủ Cộng hòa.",image:"images/bai-06-cach-mang-thang-tam.svg",alt:"Quần chúng cách mạng và cờ đỏ sao vàng tháng Tám 1945",context:"Chiến tranh thế giới thứ hai kết thúc; Nhật đầu hàng Đồng minh ngày 15/8/1945. Quân Nhật ở Đông Dương hoang mang, chính quyền tay sai suy yếu, trong khi lực lượng cách mạng đã chuẩn bị qua cao trào kháng Nhật cứu nước. Đây là thời cơ thuận lợi để Tổng khởi nghĩa.",milestones:["13/8/1945: Thành lập Ủy ban Khởi nghĩa toàn quốc, ban bố Quân lệnh số 1.","16–17/8/1945: Quốc dân Đại hội họp tại Tân Trào, tán thành chủ trương Tổng khởi nghĩa.","19/8: Hà Nội thắng lợi; 23/8: Huế; 25/8: Sài Gòn.","30/8: Vua Bảo Đại thoái vị; 2/9/1945: Hồ Chí Minh đọc Tuyên ngôn Độc lập."],keyPoints:"Nguyên nhân chủ quan: truyền thống yêu nước; sự lãnh đạo của Đảng và Chủ tịch Hồ Chí Minh; quá trình chuẩn bị lực lượng lâu dài; sức mạnh đoàn kết toàn dân. Nguyên nhân khách quan trực tiếp: Nhật đầu hàng Đồng minh, tạo thời cơ thuận lợi. Thắng lợi nhanh nhờ biết chớp thời cơ và phát động quần chúng.",meaning:"Đập tan ách thống trị của thực dân, phát xít và chế độ phong kiến; thành lập nhà nước dân chủ nhân dân đầu tiên ở Đông Nam Á; đưa dân tộc Việt Nam bước vào kỉ nguyên độc lập, tự do. Cổ vũ phong trào giải phóng dân tộc trên thế giới.",tags:"cách mạng tháng tám hồ chí minh tuyên ngôn độc lập 1945 tân trào"},
+{id:"khang-chien-chong-phap",number:"07",title:"Kháng chiến chống Pháp",period:"1945–1954",tag:"Việt Nam",summary:"Cuộc kháng chiến toàn dân, toàn diện, trường kì kết thúc với thắng lợi Điện Biên Phủ.",image:"images/bai-07-dien-bien-phu.svg",alt:"Chiến thắng Điện Biên Phủ năm 1954",context:"Sau Cách mạng tháng Tám, chính quyền cách mạng đứng trước tình thế khó khăn. Thực dân Pháp quay lại xâm lược Nam Bộ từ ngày 23/9/1945, sau đó mở rộng chiến tranh. Đảng chủ trương vừa đấu tranh ngoại giao, vừa chuẩn bị kháng chiến lâu dài.",milestones:["19/12/1946: Toàn quốc kháng chiến bùng nổ.","1947: Chiến thắng Việt Bắc, làm thất bại chiến lược đánh nhanh thắng nhanh.","1950: Chiến dịch Biên giới thắng lợi, khai thông đường liên lạc quốc tế và giành thế chủ động.","13/3–7/5/1954: Chiến dịch Điện Biên Phủ toàn thắng.","21/7/1954: Hiệp định Giơ-ne-vơ về Đông Dương được ký kết."],keyPoints:"Đường lối kháng chiến: toàn dân, toàn diện, trường kì, tự lực cánh sinh và tranh thủ sự ủng hộ quốc tế. Các mặt trận quân sự, chính trị, kinh tế, văn hóa, ngoại giao phối hợp. Điện Biên Phủ là trận quyết chiến chiến lược, làm phá sản kế hoạch Na-va của Pháp.",meaning:"Chấm dứt cuộc chiến tranh xâm lược của Pháp ở Đông Dương; miền Bắc được giải phóng, tạo cơ sở cho xây dựng chủ nghĩa xã hội và đấu tranh thống nhất đất nước. Thắng lợi cổ vũ các dân tộc thuộc địa đấu tranh giành độc lập.",tags:"pháp việt bắc biên giới điện biên phủ 1954 hiệp định giơ ne vơ"},
+{id:"khang-chien-chong-my",number:"08",title:"Kháng chiến chống Mỹ",period:"1954–1975",tag:"Việt Nam",summary:"Đấu tranh giải phóng miền Nam, bảo vệ miền Bắc, kết thúc bằng Đại thắng mùa Xuân 1975.",image:"images/bai-08-giai-phong-mien-nam.svg",alt:"Xe tăng tiến vào Dinh Độc Lập ngày 30/4/1975",context:"Sau Hiệp định Giơ-ne-vơ năm 1954, đất nước tạm thời chia cắt hai miền tại vĩ tuyến 17. Miền Bắc được giải phóng, tiến hành xây dựng chủ nghĩa xã hội; miền Nam tiếp tục đấu tranh chống Mỹ và chính quyền Sài Gòn để thống nhất đất nước.",milestones:["1959–1960: Phong trào Đồng khởi làm chuyển biến cách mạng miền Nam.","1961–1965: Đánh bại chiến lược Chiến tranh đặc biệt.","1965–1968: Đánh bại từng bước Chiến tranh cục bộ; Tết Mậu Thân 1968 tạo bước ngoặt.","1969–1973: Đánh bại Việt Nam hóa chiến tranh; Hiệp định Paris ký ngày 27/1/1973.","1975: Chiến dịch Tây Nguyên, Huế – Đà Nẵng và Hồ Chí Minh; 30/4 giải phóng Sài Gòn."],keyPoints:"Chiến tranh đặc biệt: sử dụng quân đội Sài Gòn, cố vấn và vũ khí Mỹ. Chiến tranh cục bộ: quân Mỹ trực tiếp tham chiến cùng quân đồng minh và quân Sài Gòn. Việt Nam hóa chiến tranh: quân đội Sài Gòn là lực lượng chủ yếu, Mỹ hỗ trợ bằng hỏa lực, không quân và hậu cần. Miền Bắc là hậu phương lớn, chi viện cho tiền tuyến.",meaning:"Kết thúc 21 năm kháng chiến chống Mỹ và 30 năm chiến tranh giải phóng dân tộc, giải phóng hoàn toàn miền Nam, thống nhất đất nước. Mở ra thời kì cả nước độc lập, thống nhất và đi lên xây dựng chủ nghĩa xã hội.",tags:"chống mỹ đồng khởi chiến tranh đặc biệt cục bộ việt nam hóa mậu thân paris xuân 1975"},
+{id:"bao-ve-to-quoc",number:"09",title:"Đấu tranh bảo vệ Tổ quốc sau 1975",period:"1975–1988",tag:"Việt Nam",summary:"Bảo vệ biên giới, chủ quyền biển đảo và thành quả cách mạng trong những năm đầu sau thống nhất.",image:"images/bai-09-bao-ve-to-quoc.svg",alt:"Biển đảo và hình ảnh bảo vệ chủ quyền Tổ quốc",context:"Sau năm 1975, Việt Nam thống nhất nhưng phải đối mặt với hậu quả chiến tranh, khó khăn kinh tế và tình hình an ninh phức tạp. Đất nước tiến hành bảo vệ biên giới Tây Nam, biên giới phía Bắc và chủ quyền biển đảo.",milestones:["1975–1979: Đấu tranh bảo vệ biên giới Tây Nam; ngày 7/1/1979, quân tình nguyện Việt Nam cùng lực lượng cách mạng Campuchia giải phóng Phnôm Pênh.","17/2/1979: Chiến tranh bảo vệ biên giới phía Bắc bùng nổ.","3/1988: Sự kiện Gạc Ma; 64 chiến sĩ Việt Nam hy sinh khi bảo vệ chủ quyền biển đảo."],keyPoints:"Nhiệm vụ xuyên suốt là bảo vệ độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ; kết hợp đấu tranh quân sự, chính trị và ngoại giao. Bài học: phát huy lòng yêu nước và đại đoàn kết; xây dựng quốc phòng toàn dân; kết hợp sức mạnh dân tộc với sức mạnh thời đại; giữ vững sự lãnh đạo và vận dụng nghệ thuật bảo vệ Tổ quốc phù hợp.",meaning:"Bảo vệ thành quả cách mạng, giúp nhân dân ổn định cuộc sống và giữ vững chủ quyền quốc gia. Các cuộc đấu tranh cho thấy hòa bình, độc lập và toàn vẹn lãnh thổ cần được bảo vệ thường xuyên.",tags:"biên giới tây nam phía bắc biển đảo gạc ma 1979 1988 bảo vệ tổ quốc"},
+{id:"doi-moi",number:"10",title:"Công cuộc Đổi mới",period:"Từ 1986",tag:"Việt Nam",summary:"Đổi mới toàn diện, trọng tâm là đổi mới kinh tế, đưa Việt Nam từng bước hội nhập quốc tế.",image:"images/bai-10-doi-moi.svg",alt:"Đô thị, sản xuất và phát triển kinh tế thời kì Đổi mới",context:"Đến giữa những năm 1980, Việt Nam lâm vào khủng hoảng kinh tế – xã hội; cơ chế tập trung quan liêu, bao cấp bộc lộ hạn chế. Đại hội đại biểu toàn quốc lần thứ VI của Đảng (12/1986) đề ra đường lối Đổi mới.",milestones:["12/1986: Đại hội VI khởi xướng công cuộc Đổi mới.","Trọng tâm là đổi mới kinh tế; chuyển dần sang nền kinh tế hàng hóa nhiều thành phần vận hành theo cơ chế thị trường có sự quản lý của Nhà nước.","Ba chương trình kinh tế: lương thực – thực phẩm; hàng tiêu dùng; hàng xuất khẩu.","1995: Việt Nam gia nhập ASEAN; 2007: gia nhập WTO, mở rộng hội nhập."],keyPoints:"Đổi mới được tiến hành toàn diện, đồng bộ, nhưng trước hết là đổi mới tư duy kinh tế và cơ chế quản lý. Từng bước xóa bỏ cơ chế bao cấp, phát triển sản xuất, mở rộng kinh tế đối ngoại, đồng thời đổi mới chính trị, văn hóa, xã hội theo lộ trình phù hợp.",meaning:"Đất nước thoát dần khủng hoảng, kinh tế tăng trưởng, đời sống nhân dân được cải thiện, cơ cấu kinh tế chuyển dịch và quan hệ đối ngoại mở rộng. Việt Nam nâng cao vị thế quốc tế; đồng thời cần tiếp tục giải quyết chênh lệch phát triển, chất lượng tăng trưởng và các vấn đề xã hội.",tags:"đổi mới đại hội vi kinh tế hội nhập 1986 1995 2007"}
 ];
-
-const TIMELINE_EVENTS = [
-  { year: "1945", title: "Mở đầu kỉ nguyên mới", text: "Liên hợp quốc ra đời; Cách mạng tháng Tám thành công." },
-  { year: "1954", title: "Điện Biên Phủ", text: "Thắng lợi quyết định trong kháng chiến chống Pháp." },
-  { year: "1967", title: "ASEAN thành lập", text: "Năm nước Đông Nam Á đặt nền móng hợp tác khu vực." },
-  { year: "1975", title: "Non sông liền một dải", text: "Giải phóng miền Nam, thống nhất đất nước." },
-  { year: "1986", title: "Bước ngoặt Đổi mới", text: "Đại hội VI mở ra đường phát triển mới." },
-  { year: "2015", title: "Cộng đồng ASEAN", text: "Cộng đồng ASEAN chính thức hình thành." }
+const TIMELINE_EVENTS=[
+{year:"1945",title:"Mở đầu kỉ nguyên mới",text:"Liên hợp quốc ra đời; Cách mạng tháng Tám thành công."},
+{year:"1954",title:"Điện Biên Phủ",text:"Thắng lợi quyết định trong kháng chiến chống Pháp."},
+{year:"1967",title:"ASEAN thành lập",text:"Năm nước Đông Nam Á đặt nền móng hợp tác."},
+{year:"1975",title:"Đất nước thống nhất",text:"Giải phóng miền Nam, kết thúc chiến tranh."},
+{year:"1986",title:"Bước ngoặt Đổi mới",text:"Đại hội VI mở ra đường phát triển mới."},
+{year:"2015",title:"Cộng đồng ASEAN",text:"Ba trụ cột cộng đồng chính thức hình thành."}
 ];
-
-const KEY_DATES = [
-  ["1945", "Liên hợp quốc thành lập; Cách mạng tháng Tám", "Năm bản lề của thế giới và Việt Nam"],
-  ["1946", "Toàn quốc kháng chiến", "Bắt đầu cuộc kháng chiến chống Pháp"],
-  ["1947", "Chiến dịch Việt Bắc", "Đánh bại chiến lược đánh nhanh thắng nhanh"],
-  ["1950", "Chiến dịch Biên giới", "Khai thông biên giới, giành quyền chủ động"],
-  ["1954", "Chiến thắng Điện Biên Phủ", "Kết thúc thắng lợi kháng chiến chống Pháp"],
-  ["1960", "Đồng khởi; Đại hội III", "Cách mạng miền Nam chuyển sang thế tiến công"],
-  ["1968", "Tết Mậu Thân", "Bước ngoặt của kháng chiến chống Mỹ"],
-  ["1973", "Hiệp định Paris", "Mỹ cam kết rút quân khỏi Việt Nam"],
-  ["1975", "Giải phóng miền Nam", "Đất nước thống nhất"],
-  ["1979", "Chiến tranh biên giới", "Bảo vệ Tổ quốc sau thống nhất"],
-  ["1986", "Đổi mới", "Đại hội VI khởi xướng công cuộc Đổi mới"],
-  ["1988", "Sự kiện Gạc Ma", "Bảo vệ chủ quyền biển đảo"],
-  ["1995", "Việt Nam gia nhập ASEAN", "Mở rộng hội nhập khu vực"],
-  ["2015", "Cộng đồng ASEAN hình thành", "Ba trụ cột cùng vận hành"]
+const KEY_DATES=[
+["1945","Liên hợp quốc thành lập; Cách mạng tháng Tám","Năm bản lề của thế giới và Việt Nam"],
+["1946","Toàn quốc kháng chiến","Mở đầu cuộc kháng chiến chống Pháp"],
+["1947","Chiến thắng Việt Bắc","Làm thất bại chiến lược đánh nhanh thắng nhanh"],
+["1950","Chiến dịch Biên giới","Khai thông biên giới, giành thế chủ động"],
+["1954","Điện Biên Phủ; Hiệp định Giơ-ne-vơ","Kết thúc thắng lợi kháng chiến chống Pháp"],
+["1960","Phong trào Đồng khởi","Cách mạng miền Nam chuyển sang thế tiến công"],
+["1967","ASEAN thành lập","Hợp tác khu vực Đông Nam Á"],
+["1968","Tổng tiến công và nổi dậy Tết Mậu Thân","Tạo bước ngoặt trong kháng chiến chống Mỹ"],
+["1973","Hiệp định Paris","Mỹ cam kết rút quân khỏi Việt Nam"],
+["1975","Đại thắng mùa Xuân","Giải phóng miền Nam, thống nhất đất nước"],
+["1979","Chiến tranh bảo vệ biên giới phía Bắc","Bảo vệ độc lập và toàn vẹn lãnh thổ"],
+["1986","Đại hội VI – Đổi mới","Khởi xướng công cuộc Đổi mới"],
+["1988","Sự kiện Gạc Ma","Bảo vệ chủ quyền biển đảo"],
+["1995","Việt Nam gia nhập ASEAN","Mở rộng hội nhập khu vực"],
+["2007","Việt Nam gia nhập WTO","Hội nhập kinh tế quốc tế sâu rộng"],
+["2015","Cộng đồng ASEAN hình thành","Ba trụ cột cùng vận hành"]
 ];
-
-const lessonGrid = document.querySelector("#lesson-grid");
-const timelineList = document.querySelector("#timeline-list");
-const keyDatesBody = document.querySelector("#key-dates-body");
-const searchInput = document.querySelector("#lesson-search");
-const resultCount = document.querySelector("#result-count");
-const emptyState = document.querySelector("#empty-state");
-const resetButtons = [document.querySelector("#reset-search"), document.querySelector("#empty-reset")];
-
-function escapeHtml(value) {
-  return String(value).replace(/[&<>'"]/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;" }[character]));
+const lessonGrid=document.querySelector("#lesson-grid");
+const timelineList=document.querySelector("#timeline-list");
+const keyDatesBody=document.querySelector("#key-dates-body");
+const searchInput=document.querySelector("#lesson-search");
+const resultCount=document.querySelector("#result-count");
+const emptyState=document.querySelector("#empty-state");
+const resetButtons=[document.querySelector("#reset-search"),document.querySelector("#empty-reset")];
+function escapeHtml(value){return String(value).replace(/[&<>'"]/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[char]));}
+function detailList(items){return "<ul>"+items.map(item=>"<li>"+escapeHtml(item)+"</li>").join("")+"</ul>";}
+function lessonCard(lesson){
+const detailsId="details-"+lesson.id;
+return '<article class="lesson-card" data-lesson-id="'+lesson.id+'"><div class="card-image"><span class="card-index">'+lesson.number+'</span><img src="'+lesson.image+'" alt="'+escapeHtml(lesson.alt)+'" loading="lazy"><span class="image-fallback" aria-hidden="true">'+lesson.number+'</span><span class="card-period">'+escapeHtml(lesson.period)+'</span></div><div class="card-body"><h3>'+escapeHtml(lesson.title)+'</h3><p class="card-summary">'+escapeHtml(lesson.summary)+'</p><div class="card-footer"><span class="card-tag">'+escapeHtml(lesson.tag)+'</span><button class="expand-button" type="button" aria-expanded="false" aria-controls="'+detailsId+'">Đọc nội dung <span aria-hidden="true">＋</span></button></div></div><div class="lesson-details" id="'+detailsId+'" hidden><div class="detail-group"><h4>Bối cảnh</h4><p>'+escapeHtml(lesson.context)+'</p></div><div class="detail-group"><h4>Diễn biến và mốc chính</h4>'+detailList(lesson.milestones)+'</div><div class="detail-group"><h4>Nội dung trọng tâm</h4><p>'+escapeHtml(lesson.keyPoints)+'</p></div><div class="detail-group"><h4>Kết quả và ý nghĩa</h4><p>'+escapeHtml(lesson.meaning)+'</p></div></div></article>';
 }
-
-function detailList(items) {
-  return `<ul>${items.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
+function renderTimeline(){timelineList.innerHTML=TIMELINE_EVENTS.map(e=>'<li class="timeline-event"><time>'+e.year+'</time><h3>'+escapeHtml(e.title)+'</h3><p>'+escapeHtml(e.text)+'</p></li>').join("");}
+function renderKeyDates(){keyDatesBody.innerHTML=KEY_DATES.map(([y,e,n])=>"<tr><td>"+y+"</td><td>"+escapeHtml(e)+"</td><td>"+escapeHtml(n)+"</td></tr>").join("");}
+function normalizeSearch(value){return String(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[đĐ]/g,"d").toLocaleLowerCase("vi");}
+function searchableText(l){return normalizeSearch([l.title,l.period,l.summary,l.context,l.keyPoints,l.meaning,l.tags,...l.milestones].join(" "));}
+function updateResults(count,query){resultCount.textContent=query?count+" kết quả cho “"+query+"”":count+" bài học";emptyState.hidden=count!==0;}
+function attachCardEvents(){
+lessonGrid.querySelectorAll(".expand-button").forEach(button=>button.addEventListener("click",()=>{
+const details=button.closest(".lesson-card").querySelector(".lesson-details");
+const expanded=button.getAttribute("aria-expanded")==="true";
+button.setAttribute("aria-expanded",String(!expanded));
+button.innerHTML=expanded?'Đọc nội dung <span aria-hidden="true">＋</span>':'Thu gọn <span aria-hidden="true">−</span>';
+details.hidden=expanded;
+}));
+lessonGrid.querySelectorAll("img").forEach(image=>image.addEventListener("error",()=>{
+image.hidden=true;image.closest(".card-image").classList.add("has-fallback");
+},{once:true}));
 }
-
-function lessonCard(lesson) {
-  const detailsId = `details-${lesson.id}`;
-  return `<article class="lesson-card" data-lesson-id="${lesson.id}">
-    <div class="card-image">
-      <span class="card-index">${lesson.number}</span>
-      <img src="${lesson.image}" alt="${escapeHtml(lesson.alt)}" loading="lazy">
-      <span class="image-fallback" aria-hidden="true">${lesson.number}</span>
-      <span class="card-period">${escapeHtml(lesson.period)}</span>
-    </div>
-    <div class="card-body">
-      <h3>${escapeHtml(lesson.title)}</h3>
-      <p class="card-summary">${escapeHtml(lesson.summary)}</p>
-      <div class="card-footer"><span class="card-tag">${escapeHtml(lesson.tag)}</span><button class="expand-button" type="button" aria-expanded="false" aria-controls="${detailsId}">Xem chi tiết <span aria-hidden="true">＋</span></button></div>
-    </div>
-    <div class="lesson-details" id="${detailsId}" hidden>
-      <div class="detail-group"><h4>Bối cảnh</h4><p>${escapeHtml(lesson.context)}</p></div>
-      <div class="detail-group"><h4>Mốc chính</h4>${detailList(lesson.milestones)}</div>
-      <div class="detail-group"><h4>Nội dung cần nhớ</h4><p>${escapeHtml(lesson.keyPoints)}</p></div>
-      <div class="detail-group"><h4>Ý nghĩa</h4><p>${escapeHtml(lesson.meaning)}</p></div>
-    </div>
-  </article>`;
+function renderLessons(query=""){
+const clean=normalizeSearch(query.trim());
+const visible=LESSONS.filter(l=>!clean||searchableText(l).includes(clean));
+lessonGrid.innerHTML=visible.map(lessonCard).join("");
+updateResults(visible.length,query.trim());attachCardEvents();
 }
-
-function renderTimeline() {
-  timelineList.innerHTML = TIMELINE_EVENTS.map(event => `<li class="timeline-event"><time>${event.year}</time><h3>${escapeHtml(event.title)}</h3><p>${escapeHtml(event.text)}</p></li>`).join("");
-}
-
-function renderKeyDates() {
-  keyDatesBody.innerHTML = KEY_DATES.map(([year, event, note]) => `<tr><td>${year}</td><td>${escapeHtml(event)}</td><td>${escapeHtml(note)}</td></tr>`).join("");
-}
-
-function normalizeSearch(value) {
-  return String(value)
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[đĐ]/g, "d")
-    .toLocaleLowerCase("vi");
-}
-
-function normalizedSearchText(lesson) {
-  return normalizeSearch([lesson.title, lesson.period, lesson.summary, lesson.context, lesson.keyPoints, lesson.meaning, lesson.tags, ...lesson.milestones].join(" "));
-}
-
-function updateResults(count, query) {
-  resultCount.textContent = query ? `${count} kết quả cho “${query}”` : `${count} bài học trong đề cương`;
-  emptyState.hidden = count !== 0;
-}
-
-function renderLessons(query = "") {
-  const cleanQuery = normalizeSearch(query.trim());
-  const visibleLessons = LESSONS.filter(lesson => !cleanQuery || normalizedSearchText(lesson).includes(cleanQuery));
-  lessonGrid.innerHTML = visibleLessons.map(lessonCard).join("");
-  updateResults(visibleLessons.length, query.trim());
-  attachCardEvents();
-}
-
-function attachCardEvents() {
-  lessonGrid.querySelectorAll(".expand-button").forEach(button => {
-    button.addEventListener("click", () => {
-      const details = button.closest(".lesson-card").querySelector(".lesson-details");
-      const expanded = button.getAttribute("aria-expanded") === "true";
-      button.setAttribute("aria-expanded", String(!expanded));
-      button.innerHTML = expanded ? "Xem chi tiết <span aria-hidden=\"true\">＋</span>" : "Thu gọn <span aria-hidden=\"true\">−</span>";
-      details.hidden = expanded;
-    });
-  });
-  lessonGrid.querySelectorAll("img").forEach(image => {
-    image.addEventListener("error", () => {
-      image.hidden = true;
-      image.closest(".card-image").classList.add("has-fallback");
-    }, { once: true });
-  });
-}
-
-function resetSearch() {
-  searchInput.value = "";
-  renderLessons();
-  searchInput.focus();
-}
-
-searchInput.addEventListener("input", event => renderLessons(event.target.value));
-resetButtons.forEach(button => button.addEventListener("click", resetSearch));
-renderTimeline();
-renderKeyDates();
-renderLessons();
+function resetSearch(){searchInput.value="";renderLessons();searchInput.focus();}
+searchInput.addEventListener("input",event=>renderLessons(event.target.value));
+resetButtons.forEach(button=>button.addEventListener("click",resetSearch));
+renderTimeline();renderKeyDates();renderLessons();
