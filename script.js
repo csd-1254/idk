@@ -46,9 +46,32 @@ const resetButtons=[document.querySelector("#reset-search"),document.querySelect
 function escapeHtml(value){return String(value).replace(/[&<>'"]/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[char]));}
 function detailList(items){return "<ul>"+items.map(item=>"<li>"+escapeHtml(item)+"</li>").join("")+"</ul>";}
 function lessonCard(lesson){
-const detailsId="details-"+lesson.id;
-return '<article class="lesson-card" data-lesson-id="'+lesson.id+'"><div class="card-image"><span class="card-index">'+lesson.number+'</span><img src="'+lesson.image+'" alt="'+escapeHtml(lesson.alt)+'" loading="lazy"><span class="image-fallback" aria-hidden="true">'+lesson.number+'</span><span class="card-period">'+escapeHtml(lesson.period)+'</span></div><div class="card-body"><h3>'+escapeHtml(lesson.title)+'</h3><p class="card-summary">'+escapeHtml(lesson.summary)+'</p><div class="card-footer"><span class="card-tag">'+escapeHtml(lesson.tag)+'</span><button class="expand-button" type="button" aria-expanded="false" aria-controls="'+detailsId+'">Đọc nội dung <span aria-hidden="true">＋</span></button></div></div><div class="lesson-details" id="'+detailsId+'" hidden><div class="detail-group"><h4>Bối cảnh</h4><p>'+escapeHtml(lesson.context)+'</p></div><div class="detail-group"><h4>Diễn biến và mốc chính</h4>'+detailList(lesson.milestones)+'</div><div class="detail-group"><h4>Nội dung trọng tâm</h4><p>'+escapeHtml(lesson.keyPoints)+'</p></div><div class="detail-group"><h4>Kết quả và ý nghĩa</h4><p>'+escapeHtml(lesson.meaning)+'</p></div></div></article>';
+return '<article class="lesson-card" data-lesson-id="'+lesson.id+'"><div class="card-image"><span class="card-index">'+lesson.number+'</span><img src="'+lesson.image+'" alt="'+escapeHtml(lesson.alt)+'" loading="lazy"><span class="image-fallback" aria-hidden="true">'+lesson.number+'</span><span class="card-period">'+escapeHtml(lesson.period)+'</span></div><div class="card-body"><h3>'+escapeHtml(lesson.title)+'</h3><p class="card-summary">'+escapeHtml(lesson.summary)+'</p><div class="card-footer"><span class="card-tag">'+escapeHtml(lesson.tag)+'</span><button class="expand-button" type="button" aria-haspopup="dialog">Mở bài học <span aria-hidden="true">↗</span></button></div></div></article>';
 }
+
+const readerDialog=document.createElement("dialog");
+readerDialog.className="reader-dialog";
+readerDialog.setAttribute("aria-label","Nội dung bài học");
+document.body.appendChild(readerDialog);
+let activeLessonIndex=0;
+
+function openReader(index){
+const lesson=LESSONS[index];
+if(!lesson)return;
+activeLessonIndex=index;
+const milestoneItems=lesson.milestones.map((item,i)=>'<li><span class="reader-step">'+String(i+1).padStart(2,"0")+'</span><p>'+escapeHtml(item)+'</p></li>').join("");
+const previous=LESSONS[index-1];
+const next=LESSONS[index+1];
+readerDialog.innerHTML='<div class="reader-shell"><header class="reader-topbar"><div class="reader-brand"><span class="reader-brand-mark">S</span><div><strong>Sử ký 12</strong><small>Tài liệu ôn tập · Bài '+lesson.number+'/10</small></div></div><button class="reader-close" type="button" aria-label="Đóng bài học">×</button></header><div class="reader-cover"><img src="'+lesson.image+'" alt="" aria-hidden="true"><div class="reader-cover-shade"></div><div class="reader-cover-copy"><div class="reader-tags"><span>'+escapeHtml(lesson.tag)+'</span><span>'+escapeHtml(lesson.period)+'</span></div><p class="reader-overline">BÀI '+lesson.number+' · LỊCH SỬ 12</p><h2 id="reader-title">'+escapeHtml(lesson.title)+'</h2><p class="reader-summary">'+escapeHtml(lesson.summary)+'</p></div></div><div class="reader-body"><nav class="reader-toc" aria-label="Mục lục bài học"><span class="reader-toc-title">TRONG BÀI NÀY</span><a href="#reader-context">Bối cảnh</a><a href="#reader-events">Mốc chính</a><a href="#reader-content">Trọng tâm</a><a href="#reader-meaning">Kết quả & ý nghĩa</a></nav><main class="reader-article"><section class="reader-section" id="reader-context"><p class="reader-section-kicker">01 / BỐI CẢNH</p><h3>Bối cảnh lịch sử</h3><p class="reader-prose">'+escapeHtml(lesson.context)+'</p></section><section class="reader-section" id="reader-events"><p class="reader-section-kicker">02 / DIỄN BIẾN</p><h3>Các mốc chính</h3><ol class="reader-timeline">'+milestoneItems+'</ol></section><section class="reader-section" id="reader-content"><p class="reader-section-kicker">03 / KIẾN THỨC CỐT LÕI</p><h3>Nội dung trọng tâm</h3><div class="reader-highlight"><p>'+escapeHtml(lesson.keyPoints)+'</p></div></section><section class="reader-section" id="reader-meaning"><p class="reader-section-kicker">04 / GHI NHỚ</p><h3>Kết quả và ý nghĩa</h3><p class="reader-prose">'+escapeHtml(lesson.meaning)+'</p></section><div class="reader-memory"><span class="reader-memory-icon">✦</span><div><strong>Gợi ý khi ôn thi</strong><p>Hãy tự nhắc lại bối cảnh, các mốc chính và ý nghĩa của bài bằng lời của mình trước khi chuyển sang bài tiếp theo.</p></div></div></main></div><footer class="reader-footer"><button class="reader-nav-button reader-prev" type="button" '+(previous?"":"disabled")+'><span>←</span><span><small>BÀI TRƯỚC</small><strong>'+(previous?escapeHtml(previous.title):"Đầu danh sách")+'</strong></span></button><span class="reader-page-count">'+String(index+1).padStart(2,"0")+' <i>/</i> 10</span><button class="reader-nav-button reader-next" type="button" '+(next?"":"disabled")+'><span><small>BÀI TIẾP THEO</small><strong>'+(next?escapeHtml(next.title):"Hết danh sách")+'</strong></span><span>→</span></button></footer></div>';
+readerDialog.querySelector(".reader-close").addEventListener("click",()=>readerDialog.close());
+readerDialog.querySelector(".reader-prev").addEventListener("click",()=>{if(index>0)openReader(index-1);});
+readerDialog.querySelector(".reader-next").addEventListener("click",()=>{if(index<LESSONS.length-1)openReader(index+1);});
+readerDialog.querySelectorAll(".reader-toc a").forEach(link=>link.addEventListener("click",()=>{const target=readerDialog.querySelector(link.getAttribute("href"));if(target)target.scrollIntoView({behavior:"smooth",block:"start"});}));
+if(!readerDialog.open)readerDialog.showModal();
+readerDialog.scrollTop=0;
+}
+
+readerDialog.addEventListener("click",event=>{if(event.target===readerDialog)readerDialog.close();});
 function renderTimeline(){timelineList.innerHTML=TIMELINE_EVENTS.map(e=>'<li class="timeline-event"><time>'+e.year+'</time><h3>'+escapeHtml(e.title)+'</h3><p>'+escapeHtml(e.text)+'</p></li>').join("");}
 function renderKeyDates(){keyDatesBody.innerHTML=KEY_DATES.map(([y,e,n])=>"<tr><td>"+y+"</td><td>"+escapeHtml(e)+"</td><td>"+escapeHtml(n)+"</td></tr>").join("");}
 function normalizeSearch(value){return String(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[đĐ]/g,"d").toLocaleLowerCase("vi");}
@@ -56,11 +79,9 @@ function searchableText(l){return normalizeSearch([l.title,l.period,l.summary,l.
 function updateResults(count,query){resultCount.textContent=query?count+" kết quả cho “"+query+"”":count+" bài học";emptyState.hidden=count!==0;}
 function attachCardEvents(){
 lessonGrid.querySelectorAll(".expand-button").forEach(button=>button.addEventListener("click",()=>{
-const details=button.closest(".lesson-card").querySelector(".lesson-details");
-const expanded=button.getAttribute("aria-expanded")==="true";
-button.setAttribute("aria-expanded",String(!expanded));
-button.innerHTML=expanded?'Đọc nội dung <span aria-hidden="true">＋</span>':'Thu gọn <span aria-hidden="true">−</span>';
-details.hidden=expanded;
+const id=button.closest(".lesson-card").getAttribute("data-lesson-id");
+const index=LESSONS.findIndex(lesson=>lesson.id===id);
+openReader(index);
 }));
 lessonGrid.querySelectorAll("img").forEach(image=>image.addEventListener("error",()=>{
 image.hidden=true;image.closest(".card-image").classList.add("has-fallback");
