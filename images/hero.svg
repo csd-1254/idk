@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">Quả địa cầu, đường nét Việt Nam và dòng thời gian từ 1945 đến 2015</title>
+  <defs>
+    <radialGradient id="glow" cx="68%" cy="36%" r="62%">
+      <stop offset="0" stop-color="#1c4a67"/>
+      <stop offset="1" stop-color="#081320"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e2a94e"/>
+      <stop offset="1" stop-color="#4c9aa6"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="15%" cy="90%" r="55%">
+      <stop offset="0" stop-color="#e2a94e" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#e2a94e" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="globe-clip"><circle cx="505" cy="238" r="164"/></clipPath>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" opacity=".09"/>
+    </pattern>
+  </defs>
+
+  <rect width="760" height="560" fill="#070d14"/>
+  <rect width="760" height="560" fill="url(#glow)"/>
+  <rect width="760" height="560" fill="url(#warm)"/>
+  <rect width="760" height="560" fill="url(#grid)"/>
+
+  <!-- quỹ đạo -->
+  <circle cx="505" cy="238" r="212" fill="none" stroke="#e2a94e" stroke-opacity=".28" stroke-dasharray="3 10"/>
+  <ellipse cx="505" cy="238" rx="270" ry="82" fill="none" stroke="url(#ring)" stroke-opacity=".6" transform="rotate(-18 505 238)"/>
+  <circle cx="262" cy="143" r="7" fill="#e2a94e"/>
+  <circle cx="262" cy="143" r="15" fill="none" stroke="#e2a94e" stroke-opacity=".35"/>
+
+  <!-- địa cầu -->
+  <circle cx="505" cy="238" r="164" fill="#0d2c42" stroke="#6fb3d9" stroke-opacity=".6" stroke-width="1.5"/>
+  <g clip-path="url(#globe-clip)" fill="none" stroke="#6fb3d9" stroke-opacity=".38" stroke-width="1.2">
+    <ellipse cx="505" cy="238" rx="58" ry="164"/>
+    <ellipse cx="505" cy="238" rx="112" ry="164"/>
+    <line x1="505" y1="74" x2="505" y2="402"/>
+    <ellipse cx="505" cy="238" rx="164" ry="54"/>
+    <ellipse cx="505" cy="238" rx="164" ry="114"/>
+    <line x1="341" y1="238" x2="669" y2="238"/>
+  </g>
+
+  <!-- dải cong Việt Nam -->
+  <path d="M455 128 C 512 146 566 168 552 204 C 538 240 486 240 474 274 C 462 308 528 316 518 352 C 512 374 480 380 464 392" fill="none" stroke="#e2a94e" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="552" cy="204" r="12" fill="#070d14" stroke="#f3c777" stroke-width="4"/>
+  <circle cx="474" cy="274" r="9" fill="#070d14" stroke="#f3c777" stroke-width="3.5"/>
+  <circle cx="518" cy="352" r="9" fill="#070d14" stroke="#f3c777" stroke-width="3.5"/>
+
+  <!-- các vì sao -->
+  <g fill="#f3c777">
+    <path d="M118 150 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+    <path d="M646 92 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z" opacity=".8"/>
+    <path d="M232 318 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5 -7 -7 -2.5 7 -2.5z" opacity=".7"/>
+  </g>
+
+  <!-- con dấu -->
+  <g transform="translate(108 118)">
+    <circle r="52" fill="none" stroke="#e2a94e" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <circle r="42" fill="none" stroke="#e2a94e" stroke-opacity=".5"/>
+    <text y="-4" text-anchor="middle" fill="#f3c777" font-family="Georgia, serif" font-size="21" letter-spacing="2">SỬ 12</text>
+    <text y="17" text-anchor="middle" fill="#8fa3b3" font-family="Arial, sans-serif" font-size="11" letter-spacing="3">HỌC KÌ 1</text>
+  </g>
+
+  <!-- dòng thời gian -->
+  <g font-family="Georgia, serif" font-size="19" fill="#f3c777" text-anchor="middle">
+    <line x1="64" y1="470" x2="700" y2="470" stroke="#2a4459" stroke-width="2"/>
+    <line x1="64" y1="470" x2="700" y2="470" stroke="url(#ring)" stroke-width="2" stroke-dasharray="390 900"/>
+    <g stroke="#e2a94e" stroke-width="2">
+      <line x1="96" y1="460" x2="96" y2="480"/>
+      <line x1="222" y1="460" x2="222" y2="480"/>
+      <line x1="352" y1="460" x2="352" y2="480"/>
+      <line x1="456" y1="460" x2="456" y2="480"/>
+      <line x1="548" y1="460" x2="548" y2="480"/>
+      <line x1="656" y1="460" x2="656" y2="480"/>
+    </g>
+    <text x="96" y="508">1945</text>
+    <text x="222" y="508">1954</text>
+    <text x="352" y="508">1967</text>
+    <text x="456" y="508">1975</text>
+    <text x="548" y="508">1986</text>
+    <text x="656" y="508">2015</text>
+  </g>
+
+  <!-- cờ nhỏ -->
+  <g transform="translate(600 380) rotate(-8)">
+    <line x1="0" y1="0" x2="0" y2="54" stroke="#e2a94e" stroke-width="3"/>
+    <path d="M0 0 C 22 -8 36 8 58 0 L 58 34 C 36 42 22 26 0 34 Z" fill="#c95a4a"/>
+    <path d="M29 6 l3.3 9.9 10.4 0 -8.4 6.1 3.2 9.9 -8.5 -6.2 -8.5 6.2 3.2 -9.9 -8.4 -6.1 10.4 0z" fill="#f3c777"/>
+  </g>
+</svg>

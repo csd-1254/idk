@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t">
+  <title id="t">Xe tăng tiến qua cổng Dinh Độc Lập ngày 30 tháng 4 năm 1975</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a2320"/><stop offset="1" stop-color="#0b1119"/></linearGradient>
+    <radialGradient id="sun" cx="70%" cy="22%" r="60%"><stop offset="0" stop-color="#f3a85c" stop-opacity=".55"/><stop offset="1" stop-color="#c95a4a" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".07"/></pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#sun)"/>
+  <rect width="640" height="400" fill="url(#dots)"/>
+
+  <!-- mặt trời đỏ -->
+  <circle cx="470" cy="120" r="58" fill="#c93a2e" opacity=".85"/>
+  <circle cx="470" cy="120" r="78" fill="none" stroke="#f3c777" stroke-opacity=".35" stroke-dasharray="5 9"/>
+
+  <!-- Dinh Độc Lập -->
+  <g>
+    <rect x="300" y="150" width="300" height="150" fill="#16222f"/>
+    <rect x="330" y="116" width="180" height="40" fill="#1c2c3c"/>
+    <rect x="300" y="150" width="300" height="10" fill="#e2a94e" opacity=".55"/>
+    <g fill="#0b131c">
+      <rect x="326" y="176" width="22" height="54"/><rect x="362" y="176" width="22" height="54"/>
+      <rect x="398" y="176" width="22" height="54"/><rect x="434" y="176" width="22" height="54"/>
+      <rect x="470" y="176" width="22" height="54"/><rect x="506" y="176" width="22" height="54"/>
+      <rect x="542" y="176" width="22" height="54"/>
+    </g>
+    <rect x="280" y="300" width="340" height="22" fill="#101a24"/>
+  </g>
+
+  <!-- cổng -->
+  <g fill="#22384d" stroke="#e2a94e" stroke-opacity=".4">
+    <rect x="74" y="196" width="22" height="150"/>
+    <rect x="238" y="196" width="22" height="150"/>
+    <path d="M74 196 H 260 V 226 H 74 Z"/>
+  </g>
+  <g stroke="#e2a94e" stroke-opacity=".5" stroke-width="3">
+    <line x1="120" y1="226" x2="120" y2="340"/><line x1="156" y1="226" x2="156" y2="340"/><line x1="192" y1="226" x2="192" y2="340"/>
+    <line x1="96" y1="236" x2="232" y2="236"/>
+  </g>
+
+  <!-- xe tăng -->
+  <g transform="translate(206 258)">
+    <rect x="0" y="44" width="190" height="34" rx="16" fill="#101c26"/>
+    <circle cx="34" cy="62" r="18" fill="#0a1219" stroke="#4e6b7e" stroke-width="4"/>
+    <circle cx="86" cy="62" r="18" fill="#0a1219" stroke="#4e6b7e" stroke-width="4"/>
+    <circle cx="138" cy="62" r="18" fill="#0a1219" stroke="#4e6b7e" stroke-width="4"/>
+    <path d="M28 46 L 40 14 H 136 L 156 46 Z" fill="#1c3040"/>
+    <rect x="62" y="2" width="44" height="16" rx="5" fill="#1c3040"/>
+    <rect x="146" y="20" width="112" height="11" rx="5" fill="#243c4e"/>
+    <path d="M26 22 l 16 -12 10 12z" fill="#c93a2e"/>
+  </g>
+
+  <!-- đường -->
+  <path d="M0 366 H 640 V 400 H 0 Z" fill="#0a121a"/>
+  <g stroke="#e2a94e" stroke-opacity=".5" stroke-width="5" stroke-dasharray="30 26">
+    <line x1="0" y1="384" x2="640" y2="384"/>
+  </g>
+
+  <text x="34" y="58" fill="#f3c777" font-family="Georgia, serif" font-size="30">30 · 4 · 1975</text>
+  <text x="36" y="382" fill="#e3c9b5" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">GIẢI PHÓNG MIỀN NAM · THỐNG NHẤT ĐẤT NƯỚC</text>
+  <rect x="14" y="14" width="612" height="372" rx="10" fill="none" stroke="#e2a94e" stroke-opacity=".35"/>
+</svg>

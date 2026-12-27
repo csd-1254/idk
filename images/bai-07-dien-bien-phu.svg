@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t">
+  <title id="t">Thung lũng Điện Biên Phủ với núi đồi, khói lửa và lá cờ chiến thắng trên đồi</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22333a"/><stop offset="1" stop-color="#0a1319"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2a94e" stop-opacity=".3"/><stop offset="1" stop-color="#e2a94e" stop-opacity="0"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".07"/></pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <rect width="640" height="400" fill="url(#dots)"/>
+
+  <!-- mặt trời -->
+  <circle cx="490" cy="112" r="46" fill="#e2a94e" opacity=".85"/>
+  <circle cx="490" cy="112" r="64" fill="none" stroke="#e2a94e" stroke-opacity=".3" stroke-dasharray="4 8"/>
+
+  <!-- núi xa -->
+  <path d="M0 250 L 90 150 L 170 214 L 260 118 L 360 220 L 440 166 L 540 232 L 640 170 V 400 H 0 Z" fill="#173443" opacity=".8"/>
+  <!-- núi gần -->
+  <path d="M0 300 L 110 210 L 210 276 L 320 224 L 420 286 L 520 214 L 640 290 V 400 H 0 Z" fill="#102833"/>
+
+  <!-- đồi A1 với hầm và cờ -->
+  <path d="M330 330 C 370 262 450 250 520 272 C 570 286 600 310 620 330 Z" fill="#1c3a3c"/>
+  <g transform="translate(470 268)">
+    <line x1="0" y1="0" x2="0" y2="-86" stroke="#e2a94e" stroke-width="4"/>
+    <path d="M2 -84 C 28 -92 44 -76 70 -84 L 70 -56 C 44 -48 28 -64 2 -56 Z" fill="#c93a2e"/>
+    <path d="M36 -76 l3.4 10.6 11.1 0 -9 6.5 3.4 10.6 -9 -6.6 -9 6.6 3.4 -10.6 -9 -6.5 11.1 0z" fill="#f3c777"/>
+  </g>
+
+  <!-- khói lửa -->
+  <g fill="none" stroke="#f3c777" stroke-opacity=".35" stroke-width="6" stroke-linecap="round">
+    <path d="M150 300 C 140 270 170 258 160 230"/>
+    <path d="M210 286 C 198 258 226 244 218 216"/>
+  </g>
+  <path d="M168 244 l14 22 -18 4 16 22 -30 -6 8 -18 -16 -4z" fill="#e98a4f" opacity=".8"/>
+
+  <!-- pháo công -->
+  <g transform="translate(90 316)" fill="#0a141c">
+    <rect x="0" y="0" width="150" height="26" rx="6" transform="rotate(-16)"/>
+    <circle cx="18" cy="6" r="16"/><circle cx="120" cy="-20" r="13"/>
+  </g>
+  <!-- hào chiến sĩ -->
+  <path d="M0 336 H 640 V 400 H 0 Z" fill="#0b161c"/>
+  <g fill="#0a1218">
+    <g transform="translate(210 326)"><circle cx="0" cy="-20" r="11"/><path d="M-16 26 C -14 -2 -8 -8 0 -8 C 8 -8 14 -2 16 26 Z"/><line x1="10" y1="-8" x2="34" y2="-30" stroke="#0a1218" stroke-width="5"/></g>
+    <g transform="translate(270 330)"><circle cx="0" cy="-20" r="11"/><path d="M-16 24 C -14 -2 -8 -8 0 -8 C 8 -8 14 -2 16 24 Z"/><line x1="-10" y1="-8" x2="-34" y2="-30" stroke="#0a1218" stroke-width="5"/></g>
+  </g>
+
+  <text x="34" y="58" fill="#f3c777" font-family="Georgia, serif" font-size="30">7 · 5 · 1954</text>
+  <text x="36" y="382" fill="#c9c1b2" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">CHIẾN DỊCH ĐIỆN BIÊN PHỦ · 13/3 – 7/5/1954</text>
+  <rect x="14" y="14" width="612" height="372" rx="10" fill="none" stroke="#e2a94e" stroke-opacity=".35"/>
+</svg>

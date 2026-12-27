@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t">
+  <title id="t">Ba nhà lãnh đạo tại bàn hội nghị Ianta, phía sau là hai khối ảnh hưởng</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2030"/><stop offset="1" stop-color="#08111b"/></linearGradient>
+    <radialGradient id="warm" cx="50%" cy="30%" r="60%"><stop offset="0" stop-color="#e2a94e" stop-opacity=".35"/><stop offset="1" stop-color="#e2a94e" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".07"/></pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#warm)"/>
+  <rect width="640" height="400" fill="url(#dots)"/>
+
+  <!-- hai khối -->
+  <circle cx="66" cy="150" r="150" fill="#2c5f91" opacity=".32"/>
+  <circle cx="574" cy="150" r="150" fill="#a83c2f" opacity=".34"/>
+  <path d="M320 0 V 400" stroke="#e2a94e" stroke-opacity=".35" stroke-dasharray="5 9"/>
+
+  <!-- bàn hội nghị -->
+  <rect x="60" y="272" width="520" height="26" rx="5" fill="#1b3145" stroke="#e2a94e" stroke-opacity=".45"/>
+  <rect x="88" y="298" width="464" height="10" fill="#0c1a26"/>
+  <!-- tài liệu -->
+  <g fill="#f1e7d3" opacity=".85">
+    <rect x="118" y="292" width="74" height="34" rx="3" transform="rotate(-4 155 309)"/>
+    <rect x="284" y="294" width="78" height="34" rx="3"/>
+    <rect x="448" y="292" width="74" height="34" rx="3" transform="rotate(4 485 309)"/>
+  </g>
+  <g stroke="#8a6a35" stroke-width="2">
+    <line x1="128" y1="302" x2="180" y2="299"/><line x1="128" y1="311" x2="172" y2="308"/>
+    <line x1="294" y1="305" x2="350" y2="305"/><line x1="294" y1="314" x2="338" y2="314"/>
+    <line x1="458" y1="299" x2="510" y2="302"/><line x1="460" y1="308" x2="504" y2="311"/>
+  </g>
+
+  <!-- ba nhân vật -->
+  <g fill="#0b1723">
+    <circle cx="170" cy="170" r="34"/>
+    <path d="M104 272 C 108 218 136 200 170 200 C 204 200 232 218 236 272 Z"/>
+    <circle cx="320" cy="158" r="37"/>
+    <path d="M250 272 C 254 212 284 190 320 190 C 356 190 386 212 390 272 Z"/>
+    <circle cx="470" cy="170" r="34"/>
+    <path d="M404 272 C 408 218 436 200 470 200 C 504 200 532 218 536 272 Z"/>
+  </g>
+  <!-- cà vạt / khuy áo -->
+  <g fill="#e2a94e" opacity=".8">
+    <path d="M170 218 l-8 14 8 30 8 -30z"/>
+    <path d="M320 208 l-9 15 9 34 9 -34z"/>
+    <path d="M470 218 l-8 14 8 30 8 -30z"/>
+  </g>
+
+  <!-- biểu tượng hai cực -->
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M56 64 h70 M56 80 h48" stroke="#8cc4ea"/>
+    <path d="M514 64 h70 M536 80 h48" stroke="#e98a78"/>
+  </g>
+
+  <text x="34" y="58" fill="#f3c777" font-family="Georgia, serif" font-size="30">2 · 1945</text>
+  <text x="36" y="366" fill="#c9c1b2" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">HỘI NGHỊ IANTA · MỸ – ANH – LIÊN XÔ</text>
+  <rect x="14" y="14" width="612" height="372" rx="10" fill="none" stroke="#e2a94e" stroke-opacity=".35"/>
+</svg>

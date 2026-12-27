@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t">
+  <title id="t">Biển đảo, ngọn hải đăng và chiếc khiên bảo vệ chủ quyền Tổ quốc</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c2c46"/><stop offset="1" stop-color="#07121c"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d7189" stop-opacity=".85"/><stop offset="1" stop-color="#0a1c2c"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".08"/></pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#dots)"/>
+
+  <!-- mặt trời -->
+  <circle cx="140" cy="118" r="42" fill="#e2a94e" opacity=".9"/>
+  <g stroke="#e2a94e" stroke-opacity=".35" stroke-width="3" stroke-linecap="round">
+    <line x1="140" y1="52" x2="140" y2="30"/><line x1="86" y1="118" x2="64" y2="118"/>
+    <line x1="102" y1="80" x2="86" y2="64"/><line x1="178" y1="80" x2="194" y2="64"/>
+  </g>
+
+  <!-- chim biển -->
+  <g fill="none" stroke="#e8e0cf" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M300 96 q 12 -12 24 0 q 12 -12 24 0"/>
+    <path d="M380 70 q 9 -9 18 0 q 9 -9 18 0"/>
+  </g>
+
+  <!-- biển -->
+  <rect x="0" y="266" width="640" height="134" fill="url(#sea)"/>
+  <g fill="none" stroke="#8fd0e6" stroke-opacity=".35" stroke-width="3">
+    <path d="M0 292 q 30 -12 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0"/>
+    <path d="M0 322 q 30 -12 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0" opacity=".7"/>
+    <path d="M0 352 q 30 -12 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0" opacity=".5"/>
+  </g>
+
+  <!-- đảo và hải đăng -->
+  <path d="M76 274 C 110 244 190 240 236 274 Z" fill="#173b3a"/>
+  <rect x="150" y="186" width="26" height="66" fill="#e8e0cf"/>
+  <rect x="146" y="178" width="34" height="12" rx="3" fill="#c93a2e"/>
+  <path d="M150 178 L 163 160 L 176 178 Z" fill="#e2a94e"/>
+  <g stroke="#f3c777" stroke-width="3" stroke-linecap="round"><line x1="163" y1="172" x2="88" y2="154"/><line x1="163" y1="172" x2="250" y2="150"/></g>
+  <path d="M336 276 C 362 252 424 250 462 276 Z" fill="#1a4140"/>
+  <line x1="398" y1="252" x2="398" y2="204" stroke="#e2a94e" stroke-width="3"/>
+  <path d="M400 206 l 32 -6 0 18 -32 6z" fill="#c93a2e"/>
+
+  <!-- chiếc khiên -->
+  <g transform="translate(520 188)">
+    <path d="M0 -74 L 64 -50 V 8 C 64 46 34 68 0 82 C -34 68 -64 46 -64 8 V -50 Z" fill="#132c40" stroke="#e2a94e" stroke-width="4"/>
+    <path d="M0 -52 L 44 -36 V 5 C 44 33 22 49 0 59 C -22 49 -44 33 -44 5 V -36 Z" fill="none" stroke="#8cc4ea" stroke-opacity=".5"/>
+    <path d="M0 -34 l 6.7 20.8 21.8 0 -17.6 12.8 6.7 20.8 -17.6 -12.8 -17.6 12.8 6.7 -20.8 -17.6 -12.8 21.8 0z" fill="#f3c777"/>
+  </g>
+
+  <text x="34" y="58" fill="#f3c777" font-family="Georgia, serif" font-size="30">1975 – 1988</text>
+  <text x="36" y="382" fill="#c9c1b2" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">BIÊN GIỚI TÂY NAM · BIÊN GIỚI PHÍA BẮC · BIỂN ĐẢO</text>
+  <rect x="14" y="14" width="612" height="372" rx="10" fill="none" stroke="#e2a94e" stroke-opacity=".35"/>
+</svg>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website ôn tập Lịch sử 12 học kì 1 với dòng thời gian, thẻ bài học và bảng mốc thời gian trực quan.">
+  <title>Sử ký 12 | Ôn tập học kì 1</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#noi-dung">Bỏ qua đến nội dung chính</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Sử ký 12 - Trang đầu">
+        <img class="brand-mark" src="images/favicon.svg" alt="" width="40" height="40">
+        <span><strong>Sử ký 12</strong><small>Ôn tập học kì 1</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#dong-thoi-gian">Dòng thời gian</a>
+        <a href="#bai-hoc">Bài học</a>
+        <a href="#moc-nho">Mốc nhớ</a>
+      </nav>
+    </header>
+
+    <main id="noi-dung">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Đề cương lịch sử 12</p>
+          <h1 id="hero-title">Nhớ những mốc son.<br><em>Hiểu cả một thời đại.</em></h1>
+          <p class="hero-lead">Bản rút gọn các sự kiện, nguyên nhân, diễn biến và ý nghĩa cần nhớ khi thi. Học theo mạch thời gian, ôn theo từng bài.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#bai-hoc">Bắt đầu ôn tập <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#dong-thoi-gian">Xem dòng thời gian <span aria-hidden="true">↓</span></a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>10</dt><dd>bài học trọng tâm</dd></div>
+            <div><dt>1945</dt><dd>mốc Liên hợp quốc</dd></div>
+            <div><dt>2015</dt><dd>Cộng đồng ASEAN</dd></div>
+          </dl>
+        </div>
+        <figure class="hero-art">
+          <img src="images/hero.svg" alt="Minh họa quả địa cầu, dải cong Việt Nam và dòng thời gian 1945–2015" width="760" height="560">
+        </figure>
+      </section>
+
+      <section class="timeline-section section" id="dong-thoi-gian" aria-labelledby="timeline-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Nhìn toàn cảnh</p>
+            <h2 id="timeline-title">Dòng thời gian<br><em>cần ghi nhớ</em></h2>
+          </div>
+          <p class="section-note">Từ sự ra đời của trật tự thế giới mới đến công cuộc Đổi mới của Việt Nam.</p>
+        </div>
+        <ol class="timeline-list" id="timeline-list"></ol>
+      </section>
+
+      <section class="lessons-section section" id="bai-hoc" aria-labelledby="lessons-title">
+        <div class="section-heading">
+          <p class="eyebrow">Nội dung trọng tâm</p>
+          <h2 id="lessons-title">Mười bài học,<br><em>một mạch lịch sử</em></h2>
+        </div>
+        <div class="lesson-toolbar">
+          <label class="search-box" for="lesson-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="lesson-search" type="search" placeholder="Tìm bài học, sự kiện, mốc thời gian..." autocomplete="off">
+          </label>
+          <button class="button button-ghost" id="reset-search" type="button">Hiện tất cả</button>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+        </div>
+        <div class="lesson-grid" id="lesson-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon" aria-hidden="true">⌕</span>
+          <h3>Chưa tìm thấy bài học</h3>
+          <p>Thử tìm bằng tên bài, năm hoặc một từ khóa khác.</p>
+          <button class="button button-primary" id="empty-reset" type="button">Xem lại tất cả bài</button>
+        </div>
+      </section>
+
+      <section class="dates-section section" id="moc-nho" aria-labelledby="dates-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Ôn nhanh trước giờ thi</p>
+            <h2 id="dates-title">Bảng mốc thời gian<br><em>quan trọng nhất</em></h2>
+          </div>
+          <p class="section-note">Một lần nhìn lại để kết nối các bài học thành một câu chuyện liền mạch.</p>
+        </div>
+        <div class="date-table-wrap">
+          <table class="key-date-table">
+            <caption>Các mốc thời gian quan trọng trong đề cương Lịch sử 12</caption>
+            <thead><tr><th scope="col">Năm</th><th scope="col">Sự kiện</th><th scope="col">Ghi nhớ</th></tr></thead>
+            <tbody id="key-dates-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <noscript>
+        <section class="noscript-content" aria-labelledby="noscript-title">
+          <h2 id="noscript-title">Nội dung ôn tập</h2>
+          <p>Trang tương tác cần JavaScript để tìm kiếm và mở rộng chi tiết. Các bài học chính vẫn có sẵn dưới đây:</p>
+          <ol>
+            <li>Liên hợp quốc</li>
+            <li>Trật tự thế giới hai cực Ianta</li>
+            <li>Trật tự thế giới sau Chiến tranh lạnh</li>
+            <li>Sự ra đời và phát triển ASEAN</li>
+            <li>Cộng đồng ASEAN</li>
+            <li>Cách mạng tháng Tám 1945</li>
+            <li>Kháng chiến chống Pháp (1945–1954)</li>
+            <li>Kháng chiến chống Mỹ (1954–1975)</li>
+            <li>Đấu tranh bảo vệ Tổ quốc sau 1975</li>
+            <li>Công cuộc Đổi mới từ 1986 đến nay</li>
+          </ol>
+          <p><strong>Mốc nhớ:</strong> 1945, 1954, 1967, 1975, 1986, 1995 và 2015.</p>
+        </section>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>Sử ký 12</strong> · Học để hiểu, nhớ để làm chủ.</p>
+      <p class="footer-note">Nội dung được biên soạn từ đề cương ôn tập Lịch sử 12 học kì 1.</p>
+    </footer>
+  </div>
+</body>
+</html>

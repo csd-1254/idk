@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t">
+  <title id="t">Mạng lưới nhiều trung tâm quyền lực, biểu đồ kinh tế và toàn cầu hóa</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e3041"/><stop offset="1" stop-color="#07121c"/></linearGradient>
+    <radialGradient id="glow" cx="35%" cy="55%" r="55%"><stop offset="0" stop-color="#4c9aa6" stop-opacity=".45"/><stop offset="1" stop-color="#4c9aa6" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".08"/></pattern>
+    <clipPath id="gc"><circle cx="235" cy="215" r="128"/></clipPath>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#glow)"/>
+  <rect width="640" height="400" fill="url(#dots)"/>
+
+  <!-- địa cầu -->
+  <circle cx="235" cy="215" r="128" fill="#0d3244" stroke="#6fb3d9" stroke-opacity=".55" stroke-width="2"/>
+  <g clip-path="url(#gc)" fill="none" stroke="#6fb3d9" stroke-opacity=".35" stroke-width="1.5">
+    <ellipse cx="235" cy="215" rx="45" ry="128"/><ellipse cx="235" cy="215" rx="88" ry="128"/>
+    <line x1="235" y1="87" x2="235" y2="343"/>
+    <ellipse cx="235" cy="215" rx="128" ry="44"/><ellipse cx="235" cy="215" rx="128" ry="88"/>
+    <line x1="107" y1="215" x2="363" y2="215"/>
+  </g>
+
+  <!-- mạng đa cực -->
+  <g stroke="#e2a94e" stroke-opacity=".75" stroke-width="2">
+    <line x1="150" y1="150" x2="262" y2="118"/>
+    <line x1="262" y1="118" x2="334" y2="188"/>
+    <line x1="334" y1="188" x2="286" y2="292"/>
+    <line x1="286" y1="292" x2="162" y2="278"/>
+    <line x1="162" y1="278" x2="150" y2="150"/>
+    <line x1="150" y1="150" x2="286" y2="292"/>
+    <line x1="262" y1="118" x2="162" y2="278"/>
+    <line x1="334" y1="188" x2="162" y2="278"/>
+  </g>
+  <g>
+    <circle cx="150" cy="150" r="14" fill="#4c9aa6"/><circle cx="150" cy="150" r="24" fill="none" stroke="#4c9aa6" stroke-opacity=".4"/>
+    <circle cx="262" cy="118" r="11" fill="#e2a94e"/>
+    <circle cx="334" cy="188" r="12" fill="#c95a4a"/>
+    <circle cx="286" cy="292" r="10" fill="#8cc4ea"/>
+    <circle cx="162" cy="278" r="13" fill="#f3c777"/>
+  </g>
+
+  <!-- biểu đồ kinh tế -->
+  <g transform="translate(432 80)">
+    <rect x="0" y="0" width="176" height="238" rx="14" fill="#0e1f2e" stroke="#2a4459"/>
+    <g fill="#4c9aa6">
+      <rect x="26" y="142" width="22" height="60" rx="4"/>
+      <rect x="62" y="116" width="22" height="86" rx="4" fill="#5aa9b3"/>
+      <rect x="98" y="84" width="22" height="118" rx="4" fill="#7fc0c4"/>
+      <rect x="134" y="48" width="22" height="154" rx="4" fill="#e2a94e"/>
+    </g>
+    <path d="M26 122 C 62 104 92 78 148 32" fill="none" stroke="#f3c777" stroke-width="4" stroke-linecap="round"/>
+    <path d="M132 30 l20 0 -4 20" fill="none" stroke="#f3c777" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="20" y1="214" x2="156" y2="214" stroke="#2a4459" stroke-width="2"/>
+  </g>
+
+  <text x="34" y="58" fill="#f3c777" font-family="Georgia, serif" font-size="30">Sau 1991</text>
+  <text x="36" y="366" fill="#c9c1b2" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">ĐA CỰC · KINH TẾ · HỢP TÁC · TOÀN CẦU HÓA</text>
+  <rect x="14" y="14" width="612" height="372" rx="10" fill="none" stroke="#e2a94e" stroke-opacity=".35"/>
+</svg>

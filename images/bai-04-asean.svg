@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t">
+  <title id="t">Năm lá cờ của các nước sáng lập ASEAN tại Băng Cốc năm 1967</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#173445"/><stop offset="1" stop-color="#08111b"/></linearGradient>
+    <radialGradient id="sun" cx="50%" cy="42%" r="55%"><stop offset="0" stop-color="#e2a94e" stop-opacity=".32"/><stop offset="1" stop-color="#e2a94e" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".08"/></pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#sun)"/>
+  <rect width="640" height="400" fill="url(#dots)"/>
+
+  <circle cx="320" cy="196" r="150" fill="none" stroke="#e2a94e" stroke-opacity=".22" stroke-dasharray="4 10"/>
+  <rect x="52" y="302" width="536" height="12" rx="6" fill="#1b3145" stroke="#e2a94e" stroke-opacity=".4"/>
+
+  <!-- 5 cột cờ, lá cờ đơn giản hóa -->
+  <!-- Indonesia -->
+  <g transform="translate(108 300)">
+    <line x1="0" y1="0" x2="0" y2="-200" stroke="#8fa3b3" stroke-width="4"/>
+    <rect x="2" y="-198" width="76" height="48" fill="#c95a4a"/>
+    <rect x="2" y="-150" width="76" height="24" fill="#f1e7d3"/>
+  </g>
+  <!-- Malaysia -->
+  <g transform="translate(212 300)">
+    <line x1="0" y1="0" x2="0" y2="-176" stroke="#8fa3b3" stroke-width="4"/>
+    <rect x="2" y="-174" width="76" height="72" fill="#f1e7d3"/>
+    <g fill="#c95a4a">
+      <rect x="2" y="-174" width="76" height="8"/><rect x="2" y="-158" width="76" height="8"/>
+      <rect x="2" y="-142" width="76" height="8"/><rect x="2" y="-126" width="76" height="8"/>
+      <rect x="2" y="-110" width="76" height="8"/>
+    </g>
+    <rect x="2" y="-174" width="38" height="40" fill="#254f86"/>
+    <circle cx="21" cy="-154" r="9" fill="#f3c777"/>
+  </g>
+  <!-- Philippines -->
+  <g transform="translate(316 300)">
+    <line x1="0" y1="0" x2="0" y2="-206" stroke="#8fa3b3" stroke-width="4"/>
+    <rect x="2" y="-204" width="76" height="48" fill="#2c5f91"/>
+    <rect x="2" y="-156" width="76" height="48" fill="#c95a4a"/>
+    <path d="M2 -204 L 40 -156 L 2 -108 Z" fill="#f1e7d3"/>
+    <circle cx="17" cy="-156" r="7" fill="#f3c777"/>
+  </g>
+  <!-- Singapore -->
+  <g transform="translate(420 300)">
+    <line x1="0" y1="0" x2="0" y2="-180" stroke="#8fa3b3" stroke-width="4"/>
+    <rect x="2" y="-178" width="76" height="64" fill="#f1e7d3"/>
+    <rect x="2" y="-178" width="76" height="32" fill="#c95a4a"/>
+    <circle cx="24" cy="-162" r="10" fill="#f1e7d3"/>
+    <circle cx="28" cy="-162" r="9" fill="#c95a4a"/>
+    <g fill="#f1e7d3"><circle cx="42" cy="-170" r="2.5"/><circle cx="47" cy="-162" r="2.5"/><circle cx="42" cy="-154" r="2.5"/><circle cx="37" cy="-162" r="2.5"/></g>
+  </g>
+  <!-- Thailand -->
+  <g transform="translate(524 300)">
+    <line x1="0" y1="0" x2="0" y2="-196" stroke="#8fa3b3" stroke-width="4"/>
+    <rect x="2" y="-194" width="76" height="68" fill="#c95a4a"/>
+    <rect x="2" y="-181" width="76" height="10" fill="#f1e7d3"/>
+    <rect x="2" y="-168" width="76" height="20" fill="#24406b"/>
+    <rect x="2" y="-155" width="76" height="10" fill="#f1e7d3"/>
+  </g>
+
+  <text x="34" y="58" fill="#f3c777" font-family="Georgia, serif" font-size="30">8 · 8 · 1967</text>
+  <text x="36" y="366" fill="#c9c1b2" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">TUYÊN BỐ BĂNG CỐC · 5 NƯỚC SÁNG LẬP</text>
+  <rect x="14" y="14" width="612" height="372" rx="10" fill="none" stroke="#e2a94e" stroke-opacity=".35"/>
+</svg>
