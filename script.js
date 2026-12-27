@@ -66,7 +66,7 @@ readerDialog.innerHTML='<div class="reader-shell"><header class="reader-topbar">
 readerDialog.querySelector(".reader-close").addEventListener("click",()=>readerDialog.close());
 readerDialog.querySelector(".reader-prev").addEventListener("click",()=>{if(index>0)openReader(index-1);});
 readerDialog.querySelector(".reader-next").addEventListener("click",()=>{if(index<LESSONS.length-1)openReader(index+1);});
-readerDialog.querySelectorAll(".reader-toc a").forEach(link=>link.addEventListener("click",()=>{const target=readerDialog.querySelector(link.getAttribute("href"));if(target)target.scrollIntoView({behavior:"smooth",block:"start"});}));
+readerDialog.querySelectorAll(".reader-toc a").forEach(link=>link.addEventListener("click",event=>{event.preventDefault();const target=readerDialog.querySelector(link.getAttribute("href"));if(target)target.scrollIntoView({behavior:"smooth",block:"start"});}));
 if(!readerDialog.open)readerDialog.showModal();
 readerDialog.scrollTop=0;
 }
